@@ -5,6 +5,7 @@
 | 技能 | 用途 |
 | --- | --- |
 | [cloudflare-free-tier](cloudflare-free-tier/SKILL.md) | Cloudflare 免费计划与 Workers Paid 低成本架构选择 |
+| [design-contract](design-contract/SKILL.md) | 从设计到评审随时可用的业务代码指导，新建模块前先给一页契约 |
 | [poetry-poster](poetry-poster/SKILL.md) | 原文驱动的诗词意境海报与中文排版 |
 
 ## 诗词意境海报 · poetry-poster
